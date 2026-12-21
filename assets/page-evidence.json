@@ -1,0 +1,2431 @@
+{
+  "source": {
+    "fileKey": "jdoNmrIrno9AXHu5DxHsRO",
+    "title": "云客服视觉规范组件V2.2 (Copy)",
+    "pageId": "0:1"
+  },
+  "note": "几何值为源例实测，不都是设计变量。标题按源保留，可能与实际变体有差异。用 Figma 链接中的 node-id 定位。",
+  "pages": [
+    {
+      "id": "627:34544",
+      "name": "更新日志"
+    },
+    {
+      "id": "0:1",
+      "name": "云客服（组件、页面）"
+    }
+  ],
+  "topLevelCatalog": [
+    {
+      "nodeId": "7:6314",
+      "name": "按钮",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 3359,
+      "childCount": 41
+    },
+    {
+      "nodeId": "7:6428",
+      "name": "图标",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 4128,
+      "childCount": 192
+    },
+    {
+      "nodeId": "7:7400",
+      "name": "布局",
+      "type": "FRAME",
+      "width": 2732,
+      "height": 5934,
+      "childCount": 25
+    },
+    {
+      "nodeId": "1829:21031",
+      "name": "一级标题",
+      "type": "TEXT",
+      "width": 72,
+      "height": 28,
+      "childCount": 0
+    },
+    {
+      "nodeId": "102:33218",
+      "name": "导航",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 4792,
+      "childCount": 44
+    },
+    {
+      "nodeId": "7:8757",
+      "name": "数据输入1",
+      "type": "FRAME",
+      "width": 2846,
+      "height": 6151,
+      "childCount": 55
+    },
+    {
+      "nodeId": "897:45034",
+      "name": "数据输入2",
+      "type": "FRAME",
+      "width": 2846,
+      "height": 4372,
+      "childCount": 24
+    },
+    {
+      "nodeId": "35:18263",
+      "name": "数据输入3",
+      "type": "FRAME",
+      "width": 2801,
+      "height": 5517,
+      "childCount": 45
+    },
+    {
+      "nodeId": "99:21533",
+      "name": "数据输入4",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 6149,
+      "childCount": 41
+    },
+    {
+      "nodeId": "1794:6364",
+      "name": "开关",
+      "type": "INSTANCE",
+      "width": 44,
+      "height": 22,
+      "childCount": 1
+    },
+    {
+      "nodeId": "100:22459",
+      "name": "数据展示1",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 4594,
+      "childCount": 41
+    },
+    {
+      "nodeId": "101:23899",
+      "name": "数据展示2",
+      "type": "FRAME",
+      "width": 3102,
+      "height": 6069,
+      "childCount": 43
+    },
+    {
+      "nodeId": "598:30201",
+      "name": "text",
+      "type": "INSTANCE",
+      "width": 200,
+      "height": 40,
+      "childCount": 0
+    },
+    {
+      "nodeId": "598:30202",
+      "name": "text",
+      "type": "INSTANCE",
+      "width": 200,
+      "height": 40,
+      "childCount": 0
+    },
+    {
+      "nodeId": "598:30203",
+      "name": "text",
+      "type": "INSTANCE",
+      "width": 200,
+      "height": 40,
+      "childCount": 0
+    },
+    {
+      "nodeId": "598:30204",
+      "name": "text",
+      "type": "INSTANCE",
+      "width": 200,
+      "height": 40,
+      "childCount": 0
+    },
+    {
+      "nodeId": "101:26335",
+      "name": "数据展示3",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 4534,
+      "childCount": 18
+    },
+    {
+      "nodeId": "1515:26017",
+      "name": "数据展示4",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 4534,
+      "childCount": 11
+    },
+    {
+      "nodeId": "101:29566",
+      "name": "反馈1",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 3990,
+      "childCount": 18
+    },
+    {
+      "nodeId": "102:35141",
+      "name": "图表",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 4076,
+      "childCount": 56
+    },
+    {
+      "nodeId": "7:9093",
+      "name": "_Backup / 数据输入2 / 2026-08-11",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 3604,
+      "childCount": 49
+    },
+    {
+      "nodeId": "11:14225",
+      "name": "颜色-使用规则",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 5679,
+      "childCount": 46
+    },
+    {
+      "nodeId": "11:14399",
+      "name": "圆角",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 3604,
+      "childCount": 20
+    },
+    {
+      "nodeId": "11:14575",
+      "name": "阴影",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 3604,
+      "childCount": 15
+    },
+    {
+      "nodeId": "11:14751",
+      "name": "字体",
+      "type": "FRAME",
+      "width": 2580,
+      "height": 3661,
+      "childCount": 5
+    },
+    {
+      "nodeId": "2047:19707",
+      "name": "8px备份",
+      "type": "TEXT",
+      "width": 24,
+      "height": 20,
+      "childCount": 0
+    },
+    {
+      "nodeId": "2047:19710",
+      "name": "单一布局",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "4007:22599",
+      "name": "Frame 2082896111",
+      "type": "FRAME",
+      "width": 1160,
+      "height": 621,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:19847",
+      "name": "单一布局（带三级tab)",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:19975",
+      "name": "左右布局-菜单展开",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:20148",
+      "name": "单一布局",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:20273",
+      "name": "筛选条件—更多",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:20417",
+      "name": "客户资料（待自动布局）",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:20465",
+      "name": "抽屉-常规表单",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 4
+    },
+    {
+      "nodeId": "2047:20647",
+      "name": "抽屉（标题字符限制）",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 4
+    },
+    {
+      "nodeId": "2047:20853",
+      "name": "Slice 1",
+      "type": "SLICE",
+      "width": 100,
+      "height": 100,
+      "childCount": 0
+    },
+    {
+      "nodeId": "2047:20854",
+      "name": "抽屉-拖拽上传-导入多种状态",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 4
+    },
+    {
+      "nodeId": "2047:21021",
+      "name": "抽屉-拖拽上传-校验结果多种情况",
+      "type": "FRAME",
+      "width": 1642,
+      "height": 900,
+      "childCount": 3
+    },
+    {
+      "nodeId": "2047:21094",
+      "name": "筛选条件过多-默认收起",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:21240",
+      "name": "表格页面为空（有图标）",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:21288",
+      "name": "表格页面为空（无图标）",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:21336",
+      "name": "筛选条件过多-展开",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:21481",
+      "name": "报表",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 1986,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:21533",
+      "name": "多行表身",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:21639",
+      "name": "含敏感信息提示",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:21786",
+      "name": "二级页面",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:21835",
+      "name": "二级页面（标题带辅助说明）",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 900,
+      "childCount": 2
+    },
+    {
+      "nodeId": "2047:30137",
+      "name": "Frame 2082896194",
+      "type": "FRAME",
+      "width": 850,
+      "height": 1244,
+      "childCount": 2
+    }
+  ],
+  "measuredExamples": [
+    {
+      "frame": {
+        "id": "2047:19710",
+        "name": "单一布局",
+        "type": "FRAME",
+        "x": 8650,
+        "y": 19344,
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 0,
+        "cornerRadius": 0,
+        "boundVariables": {
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:389:19528"
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layer": {
+            "id": "2047:19711",
+            "name": "Component 10",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 232,
+            "height": 900,
+            "layoutMode": "HORIZONTAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 291,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "boundVariables": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:714:31011"
+                }
+              ]
+            }
+          },
+          "children": [
+            {
+              "id": "I2047:19711;714:31321",
+              "name": "Frame 1912054650",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 232,
+              "height": 480,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "layer": {
+            "id": "2047:19712",
+            "name": "页面主体",
+            "type": "FRAME",
+            "x": 232,
+            "y": 0,
+            "width": 1208,
+            "height": 900,
+            "layoutMode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "boundVariables": {}
+          },
+          "children": [
+            {
+              "id": "2047:19713",
+              "name": "顶部导航",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 1208,
+              "height": 64,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 24,
+              "paddingRight": 20,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:19733",
+              "name": "页面页签区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 64,
+              "width": 1208,
+              "height": 42,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:19735",
+              "name": "内容区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 106,
+              "width": 1208,
+              "height": 794,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": {
+        "id": "2047:19847",
+        "name": "单一布局（带三级tab)",
+        "type": "FRAME",
+        "x": 10390,
+        "y": 19344,
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 0,
+        "cornerRadius": 0,
+        "boundVariables": {
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:389:19528"
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layer": {
+            "id": "2047:19848",
+            "name": "Component 10",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 232,
+            "height": 900,
+            "layoutMode": "HORIZONTAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 291,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "boundVariables": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:714:31011"
+                }
+              ]
+            }
+          },
+          "children": [
+            {
+              "id": "I2047:19848;714:31321",
+              "name": "Frame 1912054650",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 232,
+              "height": 480,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "layer": {
+            "id": "2047:19849",
+            "name": "页面主体",
+            "type": "FRAME",
+            "x": 232,
+            "y": 0,
+            "width": 1208,
+            "height": 900,
+            "layoutMode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "boundVariables": {}
+          },
+          "children": [
+            {
+              "id": "2047:19850",
+              "name": "顶部导航",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 1208,
+              "height": 64,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 24,
+              "paddingRight": 20,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:19870",
+              "name": "页面页签区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 64,
+              "width": 1208,
+              "height": 42,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:19872",
+              "name": "内容区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 106,
+              "width": 1208,
+              "height": 794,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": {
+        "id": "2047:19975",
+        "name": "左右布局-菜单展开",
+        "type": "FRAME",
+        "x": 12130,
+        "y": 19344,
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 0,
+        "cornerRadius": 0,
+        "boundVariables": {
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:389:19528"
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layer": {
+            "id": "2047:19976",
+            "name": "Component 10",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 64,
+            "height": 900,
+            "layoutMode": "HORIZONTAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 444,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "boundVariables": {}
+          },
+          "children": [
+            {
+              "id": "I2047:19976;716:32455",
+              "name": "Frame 1912054651",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 64,
+              "height": 456,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "layer": {
+            "id": "2047:19977",
+            "name": "页面主体",
+            "type": "FRAME",
+            "x": 64,
+            "y": 0,
+            "width": 1376,
+            "height": 900,
+            "layoutMode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "boundVariables": {}
+          },
+          "children": [
+            {
+              "id": "2047:19978",
+              "name": "顶部导航",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 1376,
+              "height": 64,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 24,
+              "paddingRight": 20,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:19998",
+              "name": "页面页签区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 64,
+              "width": 1376,
+              "height": 42,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:20000",
+              "name": "内容区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 106,
+              "width": 270,
+              "height": 786,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 10,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:20001",
+              "name": "左右内容布局",
+              "type": "FRAME",
+              "x": 0,
+              "y": 106,
+              "width": 1376,
+              "height": 794,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingBottom": 8,
+              "itemSpacing": 8,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": {
+        "id": "2047:20465",
+        "name": "抽屉-常规表单",
+        "type": "FRAME",
+        "x": 22570,
+        "y": 19344,
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 0,
+        "cornerRadius": 0,
+        "boundVariables": {
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:389:19528"
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layer": {
+            "id": "2047:20466",
+            "name": "页面主体",
+            "type": "FRAME",
+            "x": 232,
+            "y": 0,
+            "width": 1208,
+            "height": 900,
+            "layoutMode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "boundVariables": {}
+          },
+          "children": [
+            {
+              "id": "2047:20467",
+              "name": "顶部导航",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 1208,
+              "height": 64,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 24,
+              "paddingRight": 20,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:20487",
+              "name": "页面页签区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 64,
+              "width": 1208,
+              "height": 42,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:20489",
+              "name": "内容区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 106,
+              "width": 1208,
+              "height": 794,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "layer": {
+            "id": "2047:20606",
+            "name": "Component 10",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 232,
+            "height": 900,
+            "layoutMode": "HORIZONTAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 291,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "boundVariables": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:714:31011"
+                }
+              ]
+            }
+          },
+          "children": [
+            {
+              "id": "I2047:20606;714:31321",
+              "name": "Frame 1912054650",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 232,
+              "height": 480,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "layer": {
+            "id": "2047:20607",
+            "name": "Rectangle 1153",
+            "type": "RECTANGLE",
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 900,
+            "cornerRadius": 0,
+            "boundVariables": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:464:8562"
+                }
+              ]
+            }
+          },
+          "children": []
+        },
+        {
+          "layer": {
+            "id": "2047:20608",
+            "name": "抽屉/带底部操作（内容已整合）",
+            "type": "FRAME",
+            "x": 856,
+            "y": 0,
+            "width": 584,
+            "height": 900,
+            "layoutMode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "boundVariables": {}
+          },
+          "children": [
+            {
+              "id": "2047:20609",
+              "name": "矩形",
+              "type": "RECTANGLE",
+              "x": 0,
+              "y": 0,
+              "width": 584,
+              "height": 900,
+              "cornerRadius": 0,
+              "boundVariables": {
+                "fills": [
+                  {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:687:29772"
+                  }
+                ],
+                "strokes": [
+                  {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:469:8517"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "2047:20610",
+              "name": "抽屉 / 标题栏",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 584,
+              "height": 65,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 18,
+              "paddingLeft": 24,
+              "paddingRight": 24,
+              "paddingBottom": 18,
+              "itemSpacing": 16,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:20618",
+              "name": "抽屉 / 内容区域 / 分组自适应",
+              "type": "FRAME",
+              "x": 0,
+              "y": 65,
+              "width": 584,
+              "height": 769,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 24,
+              "paddingLeft": 24,
+              "paddingRight": 24,
+              "paddingBottom": 0,
+              "itemSpacing": 24,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:20642",
+              "name": "抽屉 / 底部操作栏",
+              "type": "FRAME",
+              "x": 0,
+              "y": 834,
+              "width": 584,
+              "height": 65,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 15,
+              "paddingLeft": 24,
+              "paddingRight": 24,
+              "paddingBottom": 14,
+              "itemSpacing": 16,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": {
+        "id": "2047:20854",
+        "name": "抽屉-拖拽上传-导入多种状态",
+        "type": "FRAME",
+        "x": 29530,
+        "y": 19344,
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 0,
+        "cornerRadius": 0,
+        "boundVariables": {
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:389:19528"
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layer": {
+            "id": "2047:20855",
+            "name": "页面主体",
+            "type": "FRAME",
+            "x": 232,
+            "y": 0,
+            "width": 1208,
+            "height": 900,
+            "layoutMode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "boundVariables": {}
+          },
+          "children": [
+            {
+              "id": "2047:20856",
+              "name": "顶部导航",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 1208,
+              "height": 64,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 24,
+              "paddingRight": 20,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:20876",
+              "name": "页面页签区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 64,
+              "width": 1208,
+              "height": 42,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:20878",
+              "name": "内容区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 106,
+              "width": 1208,
+              "height": 794,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "layer": {
+            "id": "2047:20995",
+            "name": "Component 10",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 232,
+            "height": 900,
+            "layoutMode": "HORIZONTAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 291,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "boundVariables": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:714:31011"
+                }
+              ]
+            }
+          },
+          "children": [
+            {
+              "id": "I2047:20995;714:31321",
+              "name": "Frame 1912054650",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 232,
+              "height": 480,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "layer": {
+            "id": "2047:20996",
+            "name": "Rectangle 1153",
+            "type": "RECTANGLE",
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 900,
+            "cornerRadius": 0,
+            "boundVariables": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:464:8562"
+                }
+              ]
+            }
+          },
+          "children": []
+        },
+        {
+          "layer": {
+            "id": "2047:20997",
+            "name": "抽屉/拖拽上传",
+            "type": "FRAME",
+            "x": 908,
+            "y": 0,
+            "width": 532,
+            "height": 900,
+            "layoutMode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "boundVariables": {}
+          },
+          "children": [
+            {
+              "id": "2047:20998",
+              "name": "矩形",
+              "type": "RECTANGLE",
+              "x": 0,
+              "y": 0,
+              "width": 532,
+              "height": 900,
+              "cornerRadius": 0,
+              "boundVariables": {
+                "fills": [
+                  {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:687:29772"
+                  }
+                ],
+                "strokes": [
+                  {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:469:8517"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "2047:20999",
+              "name": "抽屉 / 标题栏",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 532,
+              "height": 65,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 18,
+              "paddingLeft": 24,
+              "paddingRight": 24,
+              "paddingBottom": 18,
+              "itemSpacing": 16,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:21007",
+              "name": "抽屉 / 内容区域 / 分组自适应",
+              "type": "FRAME",
+              "x": 0,
+              "y": 65,
+              "width": 532,
+              "height": 769,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 24,
+              "paddingLeft": 24,
+              "paddingRight": 24,
+              "paddingBottom": 16,
+              "itemSpacing": 16,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:21016",
+              "name": "抽屉 / 底部操作栏",
+              "type": "FRAME",
+              "x": 0,
+              "y": 834,
+              "width": 532,
+              "height": 65,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 15,
+              "paddingLeft": 24,
+              "paddingRight": 24,
+              "paddingBottom": 14,
+              "itemSpacing": 16,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": {
+        "id": "2047:21094",
+        "name": "筛选条件过多-默认收起",
+        "type": "FRAME",
+        "x": 13870,
+        "y": 19344,
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 0,
+        "cornerRadius": 0,
+        "boundVariables": {
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:389:19528"
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layer": {
+            "id": "2047:21095",
+            "name": "Component 10",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 232,
+            "height": 900,
+            "layoutMode": "HORIZONTAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 291,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "boundVariables": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:714:31011"
+                }
+              ]
+            }
+          },
+          "children": [
+            {
+              "id": "I2047:21095;714:31321",
+              "name": "Frame 1912054650",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 232,
+              "height": 480,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "layer": {
+            "id": "2047:21096",
+            "name": "页面主体",
+            "type": "FRAME",
+            "x": 232,
+            "y": 0,
+            "width": 1208,
+            "height": 900,
+            "layoutMode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "boundVariables": {}
+          },
+          "children": [
+            {
+              "id": "2047:21097",
+              "name": "顶部导航",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 1208,
+              "height": 64,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 24,
+              "paddingRight": 20,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:21117",
+              "name": "页面页签区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 64,
+              "width": 1208,
+              "height": 42,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:21119",
+              "name": "内容区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 106,
+              "width": 1208,
+              "height": 794,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": {
+        "id": "2047:21240",
+        "name": "表格页面为空（有图标）",
+        "type": "FRAME",
+        "x": 26050,
+        "y": 19344,
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 0,
+        "cornerRadius": 0,
+        "boundVariables": {
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:389:19528"
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layer": {
+            "id": "2047:21241",
+            "name": "Component 10",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 232,
+            "height": 900,
+            "layoutMode": "HORIZONTAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 291,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "boundVariables": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:714:31011"
+                }
+              ]
+            }
+          },
+          "children": [
+            {
+              "id": "I2047:21241;714:31321",
+              "name": "Frame 1912054650",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 232,
+              "height": 480,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "layer": {
+            "id": "2047:21242",
+            "name": "页面主体",
+            "type": "FRAME",
+            "x": 232,
+            "y": 0,
+            "width": 1208,
+            "height": 900,
+            "layoutMode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "boundVariables": {}
+          },
+          "children": [
+            {
+              "id": "2047:21243",
+              "name": "顶部导航",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 1208,
+              "height": 64,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 24,
+              "paddingRight": 20,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:21263",
+              "name": "页面页签区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 64,
+              "width": 1208,
+              "height": 42,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:21265",
+              "name": "内容区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 106,
+              "width": 1208,
+              "height": 794,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": {
+        "id": "2047:21481",
+        "name": "报表",
+        "type": "FRAME",
+        "x": 38432,
+        "y": 19344,
+        "width": 1440,
+        "height": 1986,
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 0,
+        "cornerRadius": 0,
+        "boundVariables": {
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:389:19528"
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layer": {
+            "id": "2047:21482",
+            "name": "Component 10",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 232,
+            "height": 1986,
+            "layoutMode": "HORIZONTAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 291,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "boundVariables": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:714:31011"
+                }
+              ]
+            }
+          },
+          "children": [
+            {
+              "id": "I2047:21482;714:31321",
+              "name": "Frame 1912054650",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 232,
+              "height": 480,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "layer": {
+            "id": "2047:21483",
+            "name": "页面主体",
+            "type": "FRAME",
+            "x": 232,
+            "y": 0,
+            "width": 1208,
+            "height": 1987,
+            "layoutMode": "VERTICAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "boundVariables": {}
+          },
+          "children": [
+            {
+              "id": "2047:21484",
+              "name": "顶部导航",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 1208,
+              "height": 64,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 24,
+              "paddingRight": 20,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:21504",
+              "name": "页面页签区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 64,
+              "width": 1208,
+              "height": 42,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:21506",
+              "name": "内容区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 106,
+              "width": 1208,
+              "height": 1880,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "itemSpacing": 8,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "frame": {
+        "id": "2047:21786",
+        "name": "二级页面",
+        "type": "FRAME",
+        "x": 24310,
+        "y": 19344,
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "HORIZONTAL",
+        "paddingTop": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "itemSpacing": 0,
+        "cornerRadius": 0,
+        "boundVariables": {
+          "fills": [
+            {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:389:19528"
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layer": {
+            "id": "2047:21787",
+            "name": "Component 10",
+            "type": "INSTANCE",
+            "x": 0,
+            "y": 0,
+            "width": 232,
+            "height": 900,
+            "layoutMode": "HORIZONTAL",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 291,
+            "itemSpacing": 10,
+            "cornerRadius": 0,
+            "boundVariables": {
+              "fills": [
+                {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:714:31011"
+                }
+              ]
+            }
+          },
+          "children": [
+            {
+              "id": "I2047:21787;714:31321",
+              "name": "Frame 1912054650",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 232,
+              "height": 480,
+              "layoutMode": "VERTICAL",
+              "paddingTop": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "layer": {
+            "id": "2047:21788",
+            "name": "页面主体",
+            "type": "FRAME",
+            "x": 232,
+            "y": 0,
+            "width": 1208,
+            "height": 900,
+            "layoutMode": "NONE",
+            "paddingTop": 0,
+            "paddingLeft": 0,
+            "paddingRight": 0,
+            "paddingBottom": 0,
+            "itemSpacing": 0,
+            "cornerRadius": 0,
+            "boundVariables": {}
+          },
+          "children": [
+            {
+              "id": "2047:21789",
+              "name": "顶部导航",
+              "type": "FRAME",
+              "x": 0,
+              "y": 0,
+              "width": 1208,
+              "height": 64,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 24,
+              "paddingRight": 20,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:21809",
+              "name": "页面页签区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 64,
+              "width": 1208,
+              "height": 42,
+              "layoutMode": "HORIZONTAL",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 0,
+              "paddingBottom": 0,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            },
+            {
+              "id": "2047:21811",
+              "name": "内容区",
+              "type": "FRAME",
+              "x": 0,
+              "y": 106,
+              "width": 1208,
+              "height": 794,
+              "layoutMode": "NONE",
+              "paddingTop": 0,
+              "paddingLeft": 8,
+              "paddingRight": 8,
+              "paddingBottom": 8,
+              "itemSpacing": 0,
+              "cornerRadius": 0,
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layoutLabels": [
+    {
+      "nodeId": "1745:18700",
+      "name": "Frame 2082896208",
+      "labels": [
+        {
+          "nodeId": "28:20235",
+          "text": "画板尺寸"
+        },
+        {
+          "nodeId": "28:20237",
+          "text": "为了减少布局设定时的沟通与拆分计算成本，基于主流屏幕尺寸，我们将设计团队的标准画板宽度定为 1440px。"
+        }
+      ]
+    },
+    {
+      "nodeId": "1745:18690",
+      "name": "Frame 2082896207",
+      "labels": [
+        {
+          "nodeId": "1745:18691",
+          "text": "所有的间距都基于基准线2PX的倍数来设计，不允许非整数倍的尺寸出现，例如3、7、11等非2倍数\n\n根据亲密性原则，相关性越强的元素之间的间距越小，我们采用8px、16px、24px 为常用间距\n"
+        }
+      ]
+    },
+    {
+      "nodeId": "1745:18701",
+      "name": "Frame 2082896209",
+      "labels": [
+        {
+          "nodeId": "29:20264",
+          "text": "布局组成"
+        },
+        {
+          "nodeId": "28:20238",
+          "text": "布局中可以包含以下 4 种区域。\n\n内容区域（Content）：通常用于放置主体内容。\n\n顶部区域（Header）：位于页面顶部，通常用于放置顶部导航。\n\n侧边区域（Sider）：位于主体内容两侧，通常用于放置侧边导航。"
+        }
+      ]
+    },
+    {
+      "nodeId": "1745:18702",
+      "name": "Group 1000006430",
+      "labels": [
+        {
+          "nodeId": "29:22121",
+          "text": "核心内容区"
+        },
+        {
+          "nodeId": "1745:18676",
+          "text": "8px"
+        },
+        {
+          "nodeId": "28:20258",
+          "text": "导航栏"
+        },
+        {
+          "nodeId": "28:20259",
+          "text": "（固定）"
+        },
+        {
+          "nodeId": "28:20251",
+          "text": "顶部导航区域"
+        },
+        {
+          "nodeId": "1745:18684",
+          "text": "232PX"
+        },
+        {
+          "nodeId": "1745:18686",
+          "text": "64PX"
+        }
+      ]
+    },
+    {
+      "nodeId": "1817:20308",
+      "name": "Group 1000006447",
+      "labels": [
+        {
+          "nodeId": "1760:19403",
+          "text": "弹窗间距"
+        },
+        {
+          "nodeId": "1770:19846",
+          "text": "24PX"
+        },
+        {
+          "nodeId": "1770:19858",
+          "text": "16PX"
+        },
+        {
+          "nodeId": "1770:19886",
+          "text": "10PX"
+        },
+        {
+          "nodeId": "1809:20292",
+          "text": "8PX"
+        }
+      ]
+    },
+    {
+      "nodeId": "1819:8",
+      "name": "补充 / 一级标题与辅助说明",
+      "labels": [
+        {
+          "nodeId": "1819:12",
+          "text": "标题"
+        },
+        {
+          "nodeId": "1819:13",
+          "text": "辅助说明用于解释当前标题"
+        },
+        {
+          "nodeId": "1819:21",
+          "text": "说明距标题 2PX；标题组距内容 16PX"
+        },
+        {
+          "nodeId": "1817:20657",
+          "text": "同行说明与标题居中对齐；间距 8PX"
+        },
+        {
+          "nodeId": "1817:20318",
+          "text": "5"
+        },
+        {
+          "nodeId": "1817:20319",
+          "text": "标题与辅助说明"
+        },
+        {
+          "nodeId": "1817:20640",
+          "text": "2PX"
+        },
+        {
+          "nodeId": "1817:20642",
+          "text": "16PX"
+        },
+        {
+          "nodeId": "1817:20643",
+          "text": "辅助说明在标题下方"
+        },
+        {
+          "nodeId": "1817:20644",
+          "text": "辅助说明在标题右侧"
+        },
+        {
+          "nodeId": "1817:20647",
+          "text": "二级标题"
+        },
+        {
+          "nodeId": "1817:20648",
+          "text": "辅助说明"
+        },
+        {
+          "nodeId": "1817:20656",
+          "text": "8PX"
+        }
+      ]
+    },
+    {
+      "nodeId": "1817:20733",
+      "name": "Group 1000006456",
+      "labels": [
+        {
+          "nodeId": "1806:20057",
+          "text": "8PX"
+        },
+        {
+          "nodeId": "1746:19190",
+          "text": "5"
+        },
+        {
+          "nodeId": "1746:19191",
+          "text": "按钮间距"
+        },
+        {
+          "nodeId": "1746:19246",
+          "text": "常规页面按钮间距"
+        },
+        {
+          "nodeId": "1746:19247",
+          "text": "顶部筛选按钮间距"
+        },
+        {
+          "nodeId": "1746:19265",
+          "text": "批量操作按钮间距"
+        },
+        {
+          "nodeId": "1817:20710",
+          "text": "16PX"
+        }
+      ]
+    },
+    {
+      "nodeId": "1817:20734",
+      "name": "Group 1000006457",
+      "labels": [
+        {
+          "nodeId": "1746:19302",
+          "text": "2"
+        },
+        {
+          "nodeId": "1746:19303",
+          "text": "筛选区间距"
+        },
+        {
+          "nodeId": "1806:20041",
+          "text": "4"
+        },
+        {
+          "nodeId": "1806:20042",
+          "text": "筛选区到内容间距"
+        },
+        {
+          "nodeId": "1817:20694",
+          "text": "8PX"
+        },
+        {
+          "nodeId": "1817:20702",
+          "text": "12PX"
+        }
+      ]
+    },
+    {
+      "nodeId": "1817:20847",
+      "name": "Group 1000006458",
+      "labels": [
+        {
+          "nodeId": "1746:19267",
+          "text": "容器与卡片间距"
+        },
+        {
+          "nodeId": "1748:19377",
+          "text": "8PX"
+        },
+        {
+          "nodeId": "1748:19381",
+          "text": "2"
+        },
+        {
+          "nodeId": "1748:19382",
+          "text": "卡片与卡片间距"
+        },
+        {
+          "nodeId": "1746:19329",
+          "text": "分组标题"
+        },
+        {
+          "nodeId": "1746:19321",
+          "text": "32PX"
+        },
+        {
+          "nodeId": "1746:19325",
+          "text": "1"
+        },
+        {
+          "nodeId": "1746:19326",
+          "text": "模块间距"
+        },
+        {
+          "nodeId": "1748:19358",
+          "text": "内容与卡片边框间距"
+        },
+        {
+          "nodeId": "1817:20721",
+          "text": "12PX"
+        }
+      ]
+    },
+    {
+      "nodeId": "1817:20727",
+      "name": "Group 1000006451",
+      "labels": [
+        {
+          "nodeId": "1746:19113",
+          "text": "一级标题"
+        },
+        {
+          "nodeId": "1746:19058",
+          "text": "16PX"
+        },
+        {
+          "nodeId": "1746:19062",
+          "text": "1"
+        },
+        {
+          "nodeId": "1746:19065",
+          "text": "一级标题-二级标题/内容间距"
+        }
+      ]
+    },
+    {
+      "nodeId": "1817:20728",
+      "name": "Group 1000006452",
+      "labels": [
+        {
+          "nodeId": "1746:19120",
+          "text": "二级标题"
+        },
+        {
+          "nodeId": "1746:19127",
+          "text": "16PX"
+        },
+        {
+          "nodeId": "1746:19131",
+          "text": "2"
+        },
+        {
+          "nodeId": "1746:19132",
+          "text": "二级标题-三级标题/内容间距"
+        }
+      ]
+    },
+    {
+      "nodeId": "1817:20729",
+      "name": "Group 1000006453",
+      "labels": [
+        {
+          "nodeId": "1746:19166",
+          "text": "三级标题"
+        },
+        {
+          "nodeId": "1746:19173",
+          "text": "12PX"
+        },
+        {
+          "nodeId": "1746:19177",
+          "text": "3"
+        },
+        {
+          "nodeId": "1746:19178",
+          "text": "三级标题-内容间距"
+        }
+      ]
+    },
+    {
+      "nodeId": "1817:20730",
+      "name": "Group 1000006454",
+      "labels": [
+        {
+          "nodeId": "1746:19281",
+          "text": "8PX"
+        },
+        {
+          "nodeId": "1746:19285",
+          "text": "3"
+        },
+        {
+          "nodeId": "1746:19286",
+          "text": "正文文本间距"
+        }
+      ]
+    },
+    {
+      "nodeId": "1819:62",
+      "name": "补充 / 同模块二级分组间距",
+      "labels": [
+        {
+          "nodeId": "1819:66",
+          "text": "二级标题 A"
+        },
+        {
+          "nodeId": "1819:69",
+          "text": "二级标题 B"
+        },
+        {
+          "nodeId": "1819:74",
+          "text": "从上一组内容底部量至下一组标题顶部"
+        },
+        {
+          "nodeId": "1817:20675",
+          "text": "6"
+        },
+        {
+          "nodeId": "1817:20676",
+          "text": "同模块二级分组间距"
+        },
+        {
+          "nodeId": "1817:20679",
+          "text": "24PX"
+        }
+      ]
+    },
+    {
+      "nodeId": "1817:20848",
+      "name": "综合场景间距示例 / 三级标题与辅助说明",
+      "labels": [
+        {
+          "nodeId": "1831:4",
+          "text": "8"
+        },
+        {
+          "nodeId": "1831:5",
+          "text": "综合场景间距示例"
+        },
+        {
+          "nodeId": "1831:9",
+          "text": "一级标题"
+        },
+        {
+          "nodeId": "1831:10",
+          "text": "辅助说明文字"
+        },
+        {
+          "nodeId": "1831:13",
+          "text": "二级标题 A"
+        },
+        {
+          "nodeId": "1831:17",
+          "text": "三级标题"
+        },
+        {
+          "nodeId": "1831:29",
+          "text": "2PX"
+        },
+        {
+          "nodeId": "1831:33",
+          "text": "16PX"
+        },
+        {
+          "nodeId": "1831:49",
+          "text": "12PX"
+        },
+        {
+          "nodeId": "1829:21601",
+          "text": "24PX"
+        }
+      ]
+    },
+    {
+      "nodeId": "1819:75",
+      "name": "补充 / 同分组三级分组间距",
+      "labels": [
+        {
+          "nodeId": "1819:79",
+          "text": "三级标题 A"
+        },
+        {
+          "nodeId": "1819:82",
+          "text": "三级标题 B"
+        },
+        {
+          "nodeId": "1819:87",
+          "text": "从上一组内容底部量至下一组标题顶部"
+        },
+        {
+          "nodeId": "1817:20683",
+          "text": "7"
+        },
+        {
+          "nodeId": "1817:20684",
+          "text": "同模块三级分组间距"
+        },
+        {
+          "nodeId": "1817:20687",
+          "text": "16PX"
+        }
+      ]
+    },
+    {
+      "nodeId": "1817:20731",
+      "name": "Group 1000006455",
+      "labels": [
+        {
+          "nodeId": "1746:19234",
+          "text": "1"
+        },
+        {
+          "nodeId": "1746:19235",
+          "text": "表单间距"
+        },
+        {
+          "nodeId": "1817:20690",
+          "text": "16PX"
+        }
+      ]
+    }
+  ]
+}
