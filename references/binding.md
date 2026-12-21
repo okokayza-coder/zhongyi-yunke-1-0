@@ -2,12 +2,7 @@
 
 > 2026-12 版核对：源文件改为 `jdoNmrIrno9AXHu5DxHsRO`；`语义-yza` 集合 `VariableCollectionId:329:8798` 未变，**核心变量 ID 未变**（如 `文本颜色/正文/主要 = 329:8800`）；变量总数 129 → **128**，`.梯度-yza` 现有 2 个模式。
 
-页面中所有颜色、字号、行高、投影**默认都必须绑定到变量**，不要把十六进制写死在图层上。
-
-**「制作任何文件」都适用**：Figma 页面、组件、图标，以及 HTML/CSS/文档里的示例色，一律先引用规范变量/令牌（HTML/CSS 用 `tokens.css` 或 `var(--…)`），再谈其它。
-
-**例外只有两种**：① 变量库确实没有对应令牌（2026-12 版常见：标签底色 `#DEF7F9`、智能体标签 `#E5F7EB`、图标色调 5 色、字号 13/15、行高 22、开关关态轨道）；② 需求方明确要求保留原值。例外必须在交付里列「未绑清单：值 + 用途 + 原因」。不得以「还原 HTML / 旧稿 / 先做出来再说」为由跳过绑定。
-绑定后改一处令牌即可全站生效；换主题/暗色模式也不需要重画。
+适用于 Figma。按当前模式及语义角色选择颜色、描边、字号、行高和投影变量。保留合适的实例继承和文字样式。仅库中缺少匹配令牌或用户明确指定原值时记录例外，列位置、字段、值、用途和依据。权限不足、读取失败单列待核。
 
 ## 一、颜色绑定表
 
@@ -22,9 +17,12 @@
 | `#FFFFFF` | 文本颜色/正文/白色 | `464:8517` |
 | `#00B8C4` | 文本颜色/按钮/默认 | `329:8805` |
 | `#F94742` | 文本颜色/状态/错误 | `464:8518` |
+| `#A3A3A3` | 文本颜色/正文/输入占位 | `464:8516` |
+| `#CDCDCD` | 文本颜色/正文/弱占位 | `726:33842` |
+| `#9999A4` | 文本颜色/正文/说明（已打开页签默认） | `464:8512` |
+| `#5E5F77` | 文本颜色/正文/表格文字 | `809:35985` |
 
-> 注意：主色文字（按钮/链接/选中页签）应绑 `文本颜色/按钮/默认 #00B8C4`，而不是主色 `#04CBD8`。
-> 两者肉眼接近，但语义不同——主色用于**背景**，文字用 `#00B8C4`。
+链接、次按钮及选中页签用 `#00B8C4`。原生分页当前页保留 `464:8527` 的 `#04CBD8`，范围仅限已确认的页码层。
 
 ### 背景填充（scope `FRAME_FILL` / `SHAPE_FILL`）
 
@@ -79,37 +77,33 @@
 | 14 | `259:9646` | 20 | `259:9651` |
 | 12 | `259:9647` | 18 | `259:9652` |
 
-## 二、绑定方法
+## 设置与回读
+
+以下示例仅适用于源文件的普通 14/20 主文字、单一实色填充、字体已加载的可编辑文本。先核对变量类型，再分别写入。跨文件按已发布变量的 key 或目标库映射解析。
 
 ```js
-const v = await figma.variables.getVariableByIdAsync('VariableID:329:8800');
-
-// 填充 / 描边
-node.fills = [figma.variables.setBoundVariableForPaint(node.fills[0], 'color', v)];
-node.strokes = [figma.variables.setBoundVariableForPaint(node.strokes[0], 'color', v)];
-
-// 文字字号 / 行高
-node.setBoundVariable('fontSize', v);
-node.setBoundVariable('lineHeight', v);   // 行高单位需为 PIXELS
-
-// 投影颜色
-node.effects = [figma.variables.setBoundVariableForEffect(node.effects[0], 'color', v)];
+async function bindBody(t) {
+  const resolve = async (id, type) => {
+    const v = await figma.variables.getVariableByIdAsync('VariableID:' + id)
+    if (!v || v.resolvedType !== type) throw Error('变量不可用 ' + id)
+    return v
+  }
+  const [color, size, line] = await Promise.all([
+    resolve('329:8800','COLOR'), resolve('259:9646','FLOAT'), resolve('259:9651','FLOAT')
+  ])
+  if (!Array.isArray(t.fills) || t.fills.length !== 1 || t.fills[0].type !== 'SOLID')
+    throw Error('需逐段或逐层绑定')
+  t.fills = [figma.variables.setBoundVariableForPaint(t.fills[0], 'color', color)]
+  t.setBoundVariable('fontSize', size)
+  t.setBoundVariable('lineHeight', line)
+  if (t.fontSize !== 14 || t.lineHeight.unit !== 'PIXELS' || t.lineHeight.value !== 20 ||
+      t.fills[0].boundVariables?.color?.id !== color.id ||
+      t.boundVariables?.fontSize?.id !== size.id || t.boundVariables?.lineHeight?.id !== line.id)
+    throw Error('回读不符，请检查模式或覆盖')
+}
 ```
 
-## 三、三条硬规则
-
-1. **实例内部不要手动绑**：组件实例的填充/文字已经继承主组件的绑定，进实例里重绑会切断关联。只绑你自己新建的图层，以及实例上**为了表达状态而覆盖**的属性（如错误态描边）。
-2. **先绑再改**：绑定后再调色，改的是变量值本身，会波及其他页面。要局部差异请用变体或实例覆盖。
-3. **绑定会带来色值收敛**：例如主色文字 `#04CBD8` 绑到 `文本颜色/按钮/默认` 后变成 `#00B8C4`。这是预期行为——说明原稿用错了令牌。
-
-## 四、常见漏绑
-
-- 文字用了文本样式（`二级标题` 等）时字号/行高已自动绑定，无需再绑；
-- 手写的 12px 序号、14 Medium 小标题是**未绑定**的重灾区；
-- 描边色 `#E2E2E2` 在 `边框/默认` 与 `边框/禁用` 同值，按语义选：可交互控件用 `边框/默认`；
-- 遮罩绑 `背景/遮罩/常规` 时只有颜色绑定，透明度仍是图层值（65%），不要重复设；
-- 实例上的**状态覆盖**（如错误态描边）也要绑，因为它不属于主组件的继承链；
-- 绑完要跑一次审计：统计 `fills[0].boundVariables.color` 与 `boundVariables.fontSize` 的覆盖数，必须 100% 再交付；
-- **行高 22 无变量**（只在文本样式里），无法绑定，遇到就改用 20 或 24；
-- `表身 / Table Cell` 实例的 `#D9E1F6` 描边来自主组件且不可见，审计时**排除**，不要计入未绑项。
-- **半透明填充的绑法另有硬规则**（异步覆盖、opacity 被重置），见 SKILL.md 4.2 与 audit.md 白名单，本节不重复。
+- 14/22 缺少行高 22 变量，保留正确样式或实例并回读。`259:9651` 只代表 20。
+- 逐个可见 paint 绑定，保留顺序、透明度和混合模式。半透明令牌自带 alpha 时避免二次衰减。等待异步填色完成后再验证遮罩、指标底和面积图。
+- effect 的颜色使用投影变量，保留效果参数和透明度。渐变逐色标、混排文字逐段核对。图片本身不绑纯色，仍检查叠色、描边和效果。
+- 对继承疑点查主组件与实例覆盖。忽略不可见描边，避免为消除告警修改母版。
