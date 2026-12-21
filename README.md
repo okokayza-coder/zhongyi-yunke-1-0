@@ -1,6 +1,7 @@
 # zhongyi-yunke-1-0
 中移云客服 1.0 设计系统 Skill，基于云客服视觉规范 V2.2，含组件规范、设计令牌、页面模板与审计清单。
 可以用官方mcp链接figma，也可以用这个插件，不会消耗官方额度 https://github.com/Duoasa/Figmote 
+用到的figma规范文件：https://www.figma.com/design/jdoNmrIrno9AXHu5DxHsRO/%E4%BA%91%E5%AE%A2%E6%9C%8D%E8%A7%86%E8%A7%89%E8%A7%84%E8%8C%83%E7%BB%84%E4%BB%B6V2.2--Copy-?node-id=0-1&t=7WLPGW46HnZRP2j7-1
 
 ## 中移云客服 1.0 Skill 更新说明
 
