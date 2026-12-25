@@ -13,6 +13,7 @@
   --yk-color-text-weak-placeholder: #CDCDCD;
   --yk-color-text-tab-active: #00B8C4;
   --yk-color-text-table: #5E5F77;
+  --yk-color-text-topbar-account: #515A6E;
   --yk-color-text-page-number-active: #04CBD8;
   --yk-color-bg-page: #F0F4F4;
   --yk-color-bg-container: #F1F7F7;
@@ -34,6 +35,7 @@
   --yk-color-status-success: #2DAF36;
   --yk-color-status-notice: #00B8C4;
   --yk-color-overlay-normal: rgba(0,0,0,.65);
+  --yk-color-overlay-drawer: rgba(0,0,0,.45);
   --yk-color-overlay-tip: rgba(0,0,0,.75);
   --yk-color-chart-1: #04CBD8;
   --yk-color-chart-2: #2E54FE;
@@ -111,9 +113,10 @@
   --yk-layout-table-row-height: 41px;
   --yk-layout-table-cell-height: 40px;
   --yk-layout-table-separator: 1px;
-  --yk-layout-table-row-height-two-line: 81px;
+  --yk-layout-table-cell-padding-block: 10px;
+  --yk-layout-table-row-height-two-line: 61px;
   --yk-layout-table-multi-line-header-height: 42px;
-  --yk-layout-table-multi-line-row-height: 81px;
+  --yk-layout-table-multi-line-row-height: auto;
   --yk-layout-table-pagination-gap: 12px;
   --yk-layout-table-pagination-height: 32px;
   --yk-layout-table-cell-padding-left: 16px;
@@ -124,6 +127,17 @@
   --yk-layout-drawer-width: 532px;
   --yk-layout-drawer-width-medium: 556px;
   --yk-layout-drawer-width-wide: 584px;
+  --yk-layout-drawer-header-height: 56px;
+  --yk-layout-drawer-footer-height: 56px;
+  --yk-layout-drawer-content-padding: 24px;
+  --yk-layout-button-icon-gap: 4px;
+  --yk-layout-metric-height: 72px;
+  --yk-layout-metric-icon-box: 40px;
+  --yk-layout-metric-icon-size: 20px;
+  --yk-layout-metric-tint-opacity: 0.12;
+  --yk-layout-metric-value-size: 18px;
+  --yk-layout-metric-value-weight: 500;
+  --yk-layout-metric-unit-gap: 4px;
   --yk-layout-form-label-column: 84px;
   --yk-layout-form-input-height: 36px;
   --yk-layout-form-input-height-compact: 32px;
